@@ -1,0 +1,10 @@
+abacaxi
+elefante
+girafa
+morango
+carro
+bicicleta
+teclado
+mouse
+monitor
+caderno

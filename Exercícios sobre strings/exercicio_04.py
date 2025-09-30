@@ -1,0 +1,7 @@
+# Lê o nome do usuário
+nome = input("Digite seu nome: ")
+# Converte o nome para maiúsculas
+nome = nome.upper()
+# Imprime o nome na vertical em escada
+for i in range(len(nome)):
+    print(nome[:i+1])

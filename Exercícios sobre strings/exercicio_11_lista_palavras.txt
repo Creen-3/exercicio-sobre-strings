@@ -1,0 +1,10 @@
+banana
+computador
+python
+algoritmo
+programa
+cadeira
+janela
+livro
+telefone
+internet
